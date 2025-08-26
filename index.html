@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>GTA Planner</h2>
+        <ul>
+            <li onclick="showSection('quests')">Квесты</li>
+            <li onclick="showSection('map')">Карта</li>
+            <li onclick="showSection('profile')">Профиль</li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <div id="quests" class="section active">
+            <h3>Активные квесты</h3>
+            <div id="quest-list"></div>
+        </div>
+
+        <div id="map" class="section">
+            <h3>Карта</h3>
+            <div class="map-container">
+                <img src="assets/map.jpg" alt="GTA Map" class="map">
+            </div>
+        </div>
+
+        <div id="profile" class="section">
+            <h3>Профиль</h3>
+            <p><b>Ник:</b> Player_1</p>
+            <p><b>Уровень:</b> <span id="level">1</span></p>
+            <p><b>XP:</b> <span id="xp">0</span></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

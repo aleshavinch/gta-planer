@@ -1,0 +1,60 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #fff;
+    display: flex;
+}
+
+.sidebar {
+    width: 220px;
+    background-color: #1c1c1c;
+    padding: 20px;
+    height: 100vh;
+    border-right: 2px solid #00d4ff;
+}
+
+.sidebar h2 {
+    color: #00d4ff;
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.sidebar li:hover {
+    background-color: #00d4ff;
+    color: #000;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+.map-container {
+    max-width: 600px;
+}
+
+.map {
+    width: 100%;
+    border: 3px solid #00d4ff;
+    border-radius: 10px;
+}
